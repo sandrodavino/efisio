@@ -1,2 +1,2 @@
 # efisio
-Assistente AI Personal
+Assistente AI Personale
